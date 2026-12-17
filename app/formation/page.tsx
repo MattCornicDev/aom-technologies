@@ -103,7 +103,7 @@ export default function FormationPage() {
           src="/images/noel/sapin-noel.png"
           width={1024}
           height={1536}
-          className="bottom-0 right-0 z-0 w-40 opacity-35 sm:w-52 sm:opacity-50 md:w-64 lg:w-80"
+          className="bottom-0 right-0 z-0 w-40 opacity-35 sm:w-52 sm:opacity-100 md:w-64 lg:w-80"
         />
         <SiteTwinkles variant={2} />
         <div className="relative z-10 mx-auto max-w-6xl px-6 pb-20 pt-32 md:px-12 md:pb-28 md:pt-40">
