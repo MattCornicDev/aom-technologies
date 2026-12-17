@@ -10,10 +10,10 @@ export default function FeatureSection() {
       className="relative overflow-hidden bg-[#f4f4f4] py-28 md:py-32"
     >
       <NoelDecoration
-        src="/images/noel/1814937.svg"
+        src="/images/noel/boule-de-noel.png"
         width={1047}
         height={1280}
-        className="right-8 top-8 z-0 w-16 opacity-10 md:right-16 md:top-12 md:w-24"
+        className="left-8 top-8 z-0 w-16 opacity-90 md:right-16 md:top-12 md:w-24"
       />
       <SiteTwinkles variant={2} />
       <div className="container relative z-10 mx-auto px-6 md:px-12">

@@ -30,10 +30,10 @@ export default function WorkflowSection() {
       "
     >
       <NoelDecoration
-        src="/images/noel/1925893.svg"
+        src="/images/noel/flocon.png"
         width={1280}
         height={1225}
-        className="bottom-8 right-8 z-0 w-20 opacity-15 invert md:bottom-12 md:right-16 md:w-32"
+        className="bottom-8 right-8 z-0 w-20 opacity-95 invert md:bottom-12 md:right-16 md:w-32"
       />
       <SiteTwinkles variant={4} />
       <div className="container mx-auto px-6 md:px-12 relative z-10">

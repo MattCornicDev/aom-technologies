@@ -39,10 +39,10 @@ export default function BlogSection() {
       "
     >
       <NoelDecoration
-        src="/images/noel/2935222.svg"
+        src="/images/noel/pere-noel.png"
         width={1059}
         height={1280}
-        className="right-4 top-4 z-0 w-24 opacity-10 md:right-12 md:top-8 md:w-40"
+        className="left-4 top-4 z-0 w-24 opacity-90 md:right-12 md:top-8 md:w-40"
       />
       <SiteTwinkles variant={6} />
       <div className="container relative z-10 mx-auto px-6 md:px-12">
