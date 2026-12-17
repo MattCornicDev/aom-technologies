@@ -128,4 +128,24 @@ body {
   animation: slideInRight 0.8s ease-out forwards;
 }
 
+.site-twinkle {
+  position: absolute;
+  opacity: 0.4;
+  animation: siteTwinkle 2.8s ease-in-out infinite;
+}
+
+@keyframes siteTwinkle {
+  50% {
+    opacity: 1;
+    transform: scale(1.35);
+    filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.8));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-twinkle {
+    animation: none;
+    opacity: 0.7;
+  }
+}
 

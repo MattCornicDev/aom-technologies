@@ -1,6 +1,7 @@
 "use client";
 import { FaBolt, FaWifi, FaLeaf } from "react-icons/fa";
 import NoelDecoration from "@/components/NoelDecoration";
+import SiteTwinkles from "@/components/SiteTwinkles";
 
 export default function FeatureSection() {
   return (
@@ -14,6 +15,7 @@ export default function FeatureSection() {
         height={1280}
         className="right-8 top-8 z-0 w-16 opacity-10 md:right-16 md:top-12 md:w-24"
       />
+      <SiteTwinkles variant={2} />
       <div className="container relative z-10 mx-auto px-6 md:px-12">
         
         {/* Heading */}

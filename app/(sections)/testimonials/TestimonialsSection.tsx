@@ -1,7 +1,10 @@
+import SiteTwinkles from "@/components/SiteTwinkles";
+
 export default function TestimonialsSection() {
   return (
-    <section id="testimonials" className="bg-[#f7f7f7] px-4 py-16">
-      <div className="mx-auto max-w-3xl text-center">
+    <section id="testimonials" className="relative overflow-hidden bg-[#f7f7f7] px-4 py-16">
+      <SiteTwinkles variant={3} />
+      <div className="relative z-10 mx-auto max-w-3xl text-center">
         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#007de4]">
           Votre avis compte
         </p>

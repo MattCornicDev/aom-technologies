@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { FaTools, FaPlug, FaCheckCircle } from "react-icons/fa";
 import NoelDecoration from "@/components/NoelDecoration";
+import SiteTwinkles from "@/components/SiteTwinkles";
 
 export default function WorkflowSection() {
   const fadeUp = {
@@ -34,6 +35,7 @@ export default function WorkflowSection() {
         height={1225}
         className="bottom-8 right-8 z-0 w-20 opacity-15 invert md:bottom-12 md:right-16 md:w-32"
       />
+      <SiteTwinkles variant={4} />
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         
         {/* Wrapper interne pour Framer Motion */}

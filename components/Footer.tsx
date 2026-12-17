@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import LogoWithRings from "@/components/LogoWithRings";
+import SiteTwinkles from "@/components/SiteTwinkles";
 import {
   FaArrowUp,
   FaPhoneAlt,
@@ -17,8 +18,9 @@ export default function Footer() {
   const [isMapChoiceOpen, setIsMapChoiceOpen] = useState(false);
 
   return (
-    <footer className="bg-[#f4f4f4] pt-20 pb-10">
-      <div className="container mx-auto px-6 md:px-12">
+    <footer className="relative overflow-hidden bg-[#f4f4f4] pt-20 pb-10">
+      <SiteTwinkles variant={4} />
+      <div className="container relative z-10 mx-auto px-6 md:px-12">
 
         {/* GRID */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">

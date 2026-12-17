@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import FormationFooter from "@/components/FormationFooter";
 import LogoWithRings from "@/components/LogoWithRings";
+import NoelDecoration from "@/components/NoelDecoration";
+import SiteTwinkles from "@/components/SiteTwinkles";
 import {
   FaCode,
   FaGitAlt,
@@ -97,7 +99,14 @@ export default function FormationPage() {
         </div>
         <div className="absolute inset-0" />
 
-        <div className="relative mx-auto max-w-6xl px-6 pb-20 pt-32 md:px-12 md:pb-28 md:pt-40">
+        <NoelDecoration
+          src="/images/noel/sapin-noel.png"
+          width={1024}
+          height={1536}
+          className="bottom-0 right-0 z-0 w-40 opacity-35 sm:w-52 sm:opacity-50 md:w-64 lg:w-80"
+        />
+        <SiteTwinkles variant={2} />
+        <div className="relative z-10 mx-auto max-w-6xl px-6 pb-20 pt-32 md:px-12 md:pb-28 md:pt-40">
           <div className="max-w-3xl">
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.24em] text-[#1C4694]">
               Digital Solution
@@ -149,8 +158,9 @@ export default function FormationPage() {
         
       </section>
 
-      <section id="programme" className="mx-auto max-w-6xl px-6 py-16 md:px-12 md:py-24">
-        <div className="max-w-2xl">
+      <section id="programme" className="relative mx-auto max-w-6xl overflow-hidden px-6 py-16 md:px-12 md:py-24">
+        <SiteTwinkles variant={4} />
+        <div className="relative z-10 max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1C4694]">
             Le programme
           </p>
@@ -164,7 +174,7 @@ export default function FormationPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <div className="relative z-10 mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {modules.map((module) => {
             const Icon = module.icon;
             return (
@@ -198,8 +208,9 @@ export default function FormationPage() {
         </div>
       </section>
 
-      <section className="border-y border-slate-800 bg-[#1C4694]">
-        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-[0.9fr,1.1fr] md:px-12 md:py-20">
+      <section className="relative overflow-hidden border-y border-slate-800 bg-[#1C4694]">
+        <SiteTwinkles variant={6} />
+        <div className="relative z-10 mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-[0.9fr,1.1fr] md:px-12 md:py-20">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#AABE48]">
               À la fin du parcours
@@ -219,8 +230,9 @@ export default function FormationPage() {
         </div>
       </section>
 
-      <section id="contact-formation" className="mx-auto max-w-6xl px-6 py-16 md:px-12 md:py-24">
-        <div className="flex flex-col justify-between gap-8 border border-cyan-400/30 bg-[#1C4694] p-6 sm:p-10 md:flex-row md:items-center">
+      <section id="contact-formation" className="relative mx-auto max-w-6xl overflow-hidden px-6 py-16 md:px-12 md:py-24">
+        <SiteTwinkles variant={7} />
+        <div className="relative z-10 flex flex-col justify-between gap-8 border border-cyan-400/30 bg-[#1C4694] p-6 sm:p-10 md:flex-row md:items-center">
           <div className="max-w-xl">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#AABE48]">
               Construisons votre parcours

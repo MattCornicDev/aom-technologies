@@ -1,12 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import LogoWithRings from "@/components/LogoWithRings";
+import SiteTwinkles from "@/components/SiteTwinkles";
 import { FaEnvelope, FaLinkedin, FaMapMarkerAlt, FaMobileAlt, FaPhoneAlt } from "react-icons/fa";
 
 export default function FormationFooter() {
   return (
-    <footer className="border-slate-800 bg-slate-150 px-6 py-12 text-black md:px-12">
-      <div className="mx-auto grid max-w-6xl gap-8 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1.4fr_1fr] lg:items-start">
+    <footer className="relative overflow-hidden border-slate-800 bg-slate-150 px-6 py-12 text-black md:px-12">
+      <SiteTwinkles variant={1} />
+      <div className="relative z-10 mx-auto grid max-w-6xl gap-8 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1.4fr_1fr] lg:items-start">
         <div>
           <div className="inline-flex">
             <LogoWithRings />
@@ -70,7 +72,7 @@ export default function FormationFooter() {
           </div>
         </div>
       </div>
-      <div className="mx-auto mt-8 flex max-w-6xl flex-col gap-2 border-t border-slate-800 pt-5 text-xs sm:flex-row sm:items-center sm:justify-between">
+      <div className="relative z-10 mx-auto mt-8 flex max-w-6xl flex-col gap-2 border-t border-slate-800 pt-5 text-xs sm:flex-row sm:items-center sm:justify-between">
         <p>© {new Date().getFullYear()} AOM Technologies &amp; Services — Tous droits réservés.</p>
         <Link href="/mentions-legales" className="transition hover:font-bold">
           Mentions légales
