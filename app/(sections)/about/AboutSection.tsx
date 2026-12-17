@@ -23,10 +23,10 @@ export default function AboutSection() {
       "
     >
       <NoelDecoration
-        src="/images/noel/1077428.svg"
+        src="/images/noel/flocon.png"
         width={1173}
         height={1280}
-        className="right-8 top-8 z-0 w-16 opacity-20 invert md:right-16 md:top-12 md:w-24"
+        className="right-8 top-8 z-0 w-16 opacity-100 invert md:right-16 md:top-12 md:w-24"
       />
       <SiteTwinkles variant={1} />
 
