@@ -75,10 +75,10 @@ export default function HeroSection() {
         <LogoWithRings />
       </div>
       <NoelDecoration
-        src="/images/noel/1096209.svg"
-        width={1280}
-        height={1078}
-        className="right-0 top-12 z-0 w-52 opacity-20 sm:w-72 lg:w-[28rem]"
+        src="/images/noel/compo-noel.png"
+        width={1536}
+        height={1024}
+        className="bottom-0 right-0 z-0 w-56 opacity-90 sm:w-72 lg:w-[32rem]"
       />
       {/* Glow électrique bleu */}
       <div
