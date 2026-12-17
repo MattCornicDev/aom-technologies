@@ -1,5 +1,6 @@
 "use client";
 import BlogCard from "@/components/BlogCard";
+import NoelDecoration from "@/components/NoelDecoration";
 
 export default function BlogSection() {
   const posts = [
@@ -24,6 +25,8 @@ export default function BlogSection() {
     <section
       id="blog"
       className="
+        relative
+        overflow-hidden
         section-news 
         py-20 md:py-24 lg:py-32
         bg-gradient-to-br 
@@ -34,7 +37,13 @@ export default function BlogSection() {
         animate-gradientFlow
       "
     >
-      <div className="container mx-auto px-6 md:px-12">
+      <NoelDecoration
+        src="/images/noel/2935222.svg"
+        width={1059}
+        height={1280}
+        className="right-4 top-4 z-0 w-24 opacity-10 md:right-12 md:top-8 md:w-40"
+      />
+      <div className="container relative z-10 mx-auto px-6 md:px-12">
         <h3 className="mb-12 text-center text-3xl font-semibold uppercase text-[#0059ff] md:mb-14 md:text-4xl lg:mb-20">
           Actualités
         </h3>

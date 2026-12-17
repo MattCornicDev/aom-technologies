@@ -1,13 +1,20 @@
 "use client";
 import { FaBolt, FaWifi, FaLeaf } from "react-icons/fa";
+import NoelDecoration from "@/components/NoelDecoration";
 
 export default function FeatureSection() {
   return (
     <section
       id="features"
-      className="bg-[#f4f4f4] py-28 md:py-32"
+      className="relative overflow-hidden bg-[#f4f4f4] py-28 md:py-32"
     >
-      <div className="container mx-auto px-6 md:px-12">
+      <NoelDecoration
+        src="/images/noel/1814937.svg"
+        width={1047}
+        height={1280}
+        className="right-8 top-8 z-0 w-16 opacity-10 md:right-16 md:top-12 md:w-24"
+      />
+      <div className="container relative z-10 mx-auto px-6 md:px-12">
         
         {/* Heading */}
         <div className="text-center mb-20">

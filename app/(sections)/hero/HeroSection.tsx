@@ -1,12 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import LogoWithRings from "@/components/LogoWithRings";
-{/* }
-import citrouille from "@/components/citrouille.svg";
-import toileAraignee from "@/components/toile-araignee.svg";
-*/}  
+import NoelDecoration from "@/components/NoelDecoration";
 import { Orbitron } from "next/font/google";
 
 const orbitron = Orbitron({
@@ -78,27 +74,12 @@ export default function HeroSection() {
       <div className="absolute top-6 left-6 z-50">
         <LogoWithRings />
       </div>
-{/* Background images
-      <Image
-        src={toileAraignee}
-        alt=""
-        aria-hidden="true"
+      <NoelDecoration
+        src="/images/noel/1096209.svg"
         width={1280}
-        height={1173}
-        unoptimized
-        className="pointer-events-none absolute right-0 top-0 z-0 w-56 opacity-10 sm:w-72 lg:w-[28rem]"
+        height={1078}
+        className="right-0 top-12 z-0 w-52 opacity-20 sm:w-72 lg:w-[28rem]"
       />
-
-      <Image
-        src={citrouille}
-        alt=""
-        aria-hidden="true"
-        width={1280}
-        height={1064}
-        unoptimized
-        className="pointer-events-none absolute bottom-0 left-0 z-0 w-40 opacity-10 sm:w-56 lg:w-72"
-      />
- */} 
       {/* Glow électrique bleu */}
       <div
         className="absolute inset-0"

@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import NoelDecoration from "@/components/NoelDecoration";
 
 export default function AboutSection() {
   return (
@@ -20,6 +21,13 @@ export default function AboutSection() {
         overflow-hidden
       "
     >
+      <NoelDecoration
+        src="/images/noel/1077428.svg"
+        width={1173}
+        height={1280}
+        className="right-8 top-8 z-0 w-16 opacity-20 invert md:right-16 md:top-12 md:w-24"
+      />
+
       {/* Image flottante à droite (desktop only) */}
       <div className="hidden md:block absolute top-1/2 right-6 -translate-y-1/2 w-[50%] max-w-[700px]">
         <Image
@@ -32,7 +40,7 @@ export default function AboutSection() {
       </div>
 
       {/* Contenu */}
-      <div className="container mx-auto px-5 sm:px-6 md:px-12">
+      <div className="container relative z-10 mx-auto px-5 sm:px-6 md:px-12">
         <div className="w-full md:w-1/2 md:pr-8 lg:pr-12">
           <header>
             <h3
