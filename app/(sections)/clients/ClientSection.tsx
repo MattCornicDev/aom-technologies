@@ -1,11 +1,14 @@
 "use client";
 import Image from "next/image";
+import SiteTwinkles from "@/components/SiteTwinkles";
+
 export default function ClientSection() {
   return (
     <section
       id="clients"
       className="relative overflow-hidden py-28 md:py-32 bg-[#f8f9fb]"
     >
+      <SiteTwinkles variant={5} />
       <div className="container relative z-10 mx-auto px-6 md:px-12 text-center">
 
         {/* Heading */}

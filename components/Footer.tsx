@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import LogoWithRings from "@/components/LogoWithRings";
+import SiteTwinkles from "@/components/SiteTwinkles";
 import {
   FaArrowUp,
   FaPhoneAlt,
@@ -18,6 +19,7 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden bg-[#f4f4f4] pt-20 pb-10">
+      <SiteTwinkles variant={4} />
       <div className="container relative z-10 mx-auto px-6 md:px-12">
 
         {/* GRID */}
