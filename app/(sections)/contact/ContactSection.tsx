@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaMobileAlt } from "react-icons/fa";
-import SiteTwinkles from "@/components/SiteTwinkles";
 
 export default function ContactSection() {
   const [loading, setLoading] = useState(false);
@@ -47,7 +46,6 @@ export default function ContactSection() {
 
   return (
     <section id="contact" className="relative overflow-hidden py-12 bg-[#f7f7f7]">
-      <SiteTwinkles variant={7} />
       <div className="relative z-10 max-w-6xl mx-auto px-4">
 
         <h3 className="text-[#007de4] text-2xl md:text-3xl font-extrabold uppercase mb-10">

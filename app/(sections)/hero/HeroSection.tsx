@@ -2,8 +2,6 @@
 
 import { useEffect, useState } from "react";
 import LogoWithRings from "@/components/LogoWithRings";
-import NoelDecoration from "@/components/NoelDecoration";
-import SiteTwinkles from "@/components/SiteTwinkles";
 import { Orbitron } from "next/font/google";
 
 const orbitron = Orbitron({
@@ -75,13 +73,6 @@ export default function HeroSection() {
       <div className="absolute top-6 left-6 z-50">
         <LogoWithRings />
       </div>
-      <NoelDecoration
-        src="/images/noel/compo-noel.png"
-        width={1536}
-        height={1024}
-        className="bottom-0 right-0 z-0 w-56 opacity-90 sm:w-72 lg:w-[32rem]"
-      />
-      <SiteTwinkles variant={0} />
       {/* Glow électrique bleu */}
       <div
         className="absolute inset-0"
