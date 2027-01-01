@@ -28,6 +28,109 @@ body {
 
 }
 
+.new-year-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  overflow: visible;
+  border: 1px solid rgba(252, 211, 77, 0.7);
+  border-radius: 1.25rem;
+  background:
+    linear-gradient(120deg, rgba(30, 41, 59, 0.96), rgba(7, 26, 51, 0.96)),
+    #071a33;
+  padding: 0.9rem 1.5rem;
+  color: white;
+  text-align: left;
+  box-shadow:
+    0 12px 36px rgba(0, 0, 0, 0.35),
+    0 0 28px rgba(245, 158, 11, 0.16),
+    inset 0 1px rgba(255, 255, 255, 0.12);
+  animation: new-year-glow 3s ease-in-out infinite;
+}
+
+.new-year-badge-mobile {
+  gap: 0.65rem;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.new-year-spark {
+  display: inline-block;
+  color: #fcd34d;
+  font-size: 1.4rem;
+  text-shadow: 0 0 16px rgba(252, 211, 77, 0.8);
+  animation: new-year-spark 1.8s ease-in-out infinite;
+}
+
+.new-year-spark-right {
+  animation-delay: 0.9s;
+}
+
+.new-year-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.new-year-intro {
+  color: #fcd34d;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.new-year-title {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.new-year-year {
+  color: #fcd34d;
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    0 0 12px rgba(245, 158, 11, 0.55),
+    0 0 28px rgba(245, 158, 11, 0.28);
+}
+
+.new-year-badge-mobile .new-year-intro {
+  font-size: 0.58rem;
+}
+
+.new-year-badge-mobile .new-year-title {
+  font-size: 0.9rem;
+}
+
+.new-year-badge-mobile .new-year-year {
+  font-size: 1.45rem;
+}
+
+@keyframes new-year-glow {
+  0%, 100% {
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35), 0 0 24px rgba(245, 158, 11, 0.13), inset 0 1px rgba(255, 255, 255, 0.12);
+  }
+  50% {
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4), 0 0 34px rgba(245, 158, 11, 0.3), inset 0 1px rgba(255, 255, 255, 0.18);
+  }
+}
+
+@keyframes new-year-spark {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.7) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) rotate(45deg);
+  }
+}
+
 
 @layer utilities {
   @keyframes gradientFlow {
