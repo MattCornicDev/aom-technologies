@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import LogoWithRings from "@/components/LogoWithRings";
-import NoelDecoration from "@/components/NoelDecoration";
 import SiteTwinkles from "@/components/SiteTwinkles";
 import { Orbitron } from "next/font/google";
 
@@ -12,6 +11,21 @@ const orbitron = Orbitron({
 });
 
 const animatedPhrase = "La technologie à votre service";
+
+function NewYearBanner() {
+  return (
+    <div className="new-year-banner" role="note" aria-label="Bonne année 2027">
+      <span className="new-year-firework new-year-firework-left" aria-hidden="true" />
+      <span className="new-year-firework new-year-firework-right" aria-hidden="true" />
+      <div className="new-year-ribbon">
+        <span className="new-year-ribbon-message">Toute l&apos;équipe AOM vous souhaite</span>
+        <span className="new-year-ribbon-title">
+          Bonne année <strong>2027</strong> !
+        </span>
+      </div>
+    </div>
+  );
+}
 
 function StyledAom() {      
   return (
@@ -67,20 +81,15 @@ export default function HeroSection() {
     <section
       id="home"
       className="
-        relative w-full h-screen flex items-center justify-start overflow-hidden
+        relative flex min-h-screen w-full items-center justify-start overflow-hidden
         bg-white
+        lg:h-screen
       "
     >
       {/* Logo */}
       <div className="absolute top-6 left-6 z-50">
         <LogoWithRings />
       </div>
-      <NoelDecoration
-        src="/images/noel/compo-noel.png"
-        width={1536}
-        height={1024}
-        className="bottom-0 right-0 z-0 w-56 opacity-90 sm:w-72 lg:w-[32rem]"
-      />
       <SiteTwinkles variant={0} />
       {/* Glow électrique bleu */}
       <div
@@ -97,6 +106,7 @@ export default function HeroSection() {
       >
         <div className="w-full max-w-6xl px-10">
           <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
+            <NewYearBanner />
             <h2
               className="
                 text-[40px]
@@ -134,24 +144,16 @@ export default function HeroSection() {
        
       </div>
 
-      <div className="relative z-10 flex min-h-screen w-full items-center px-6 pt-24 pb-12 md:px-12 lg:hidden">
+      <div className={`${orbitron.className} relative z-10 flex min-h-screen w-full items-center px-6 pt-20 pb-16 sm:pt-24 md:px-12 lg:hidden`}>
         <div className="w-full max-w-sm md:max-w-2xl">
-          <h1 className="-translate-y-8 text-center text-4xl font-bold leading-tight text-[#111827] md:text-5xl">
+          <NewYearBanner />
+          <h1 className="text-center text-4xl font-bold leading-tight text-[#111827] md:text-5xl">
             <StyledAom />
             <br />
-            <span className="mt-6 block whitespace-nowrap text-2xl md:text-3xl">
+            <span className="mt-4 block text-lg leading-snug sm:text-xl md:text-3xl">
               TECHNOLOGIES & SERVICES
             </span>
           </h1>
-          <p className="mt-4 mb-6 min-h-5 text-sm font-semibold uppercase tracking-[0.2em] text-[#007ee5] md:text-base">
-            {typedPhrase}
-            {cursorVisible && <span className="ml-1 inline-block">|</span>}
-          </p>
-
-          <p className="mt-5 mb-6 text-base leading-relaxed text-gray-600">
-
-          </p>
-
           <div className="mt-8 border-l-2 border-[#007ee5] pl-4">
             <p className="text-sm font-semibold uppercase tracking-[0.12em] text-gray-800">
               Nos expertises
@@ -164,6 +166,10 @@ export default function HeroSection() {
 
           </div>
         </div>
+        <p className="absolute bottom-8 left-6 min-h-6 text-left text-xs font-semibold uppercase tracking-[0.16em] text-[#007ee5] sm:left-10 sm:text-sm">
+          {typedPhrase}
+          {cursorVisible && <span className="ml-1 inline-block">|</span>}
+        </p>
       </div>
 
       {/* Overlay */}

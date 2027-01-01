@@ -1,6 +1,5 @@
 "use client";
 import BlogCard from "@/components/BlogCard";
-import NoelDecoration from "@/components/NoelDecoration";
 import SiteTwinkles from "@/components/SiteTwinkles";
 
 export default function BlogSection() {
@@ -38,12 +37,6 @@ export default function BlogSection() {
         animate-gradientFlow
       "
     >
-      <NoelDecoration
-        src="/images/noel/pere-noel.png"
-        width={1059}
-        height={1280}
-        className="left-4 top-4 z-0 w-24 opacity-90 md:right-12 md:top-8 md:w-40"
-      />
       <SiteTwinkles variant={6} />
       <div className="container relative z-10 mx-auto px-6 md:px-12">
         <h3 className="mb-12 text-center text-3xl font-semibold uppercase text-[#0059ff] md:mb-14 md:text-4xl lg:mb-20">

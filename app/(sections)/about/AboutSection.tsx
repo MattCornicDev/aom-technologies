@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import NoelDecoration from "@/components/NoelDecoration";
 import SiteTwinkles from "@/components/SiteTwinkles";
 
 export default function AboutSection() {
@@ -22,12 +21,6 @@ export default function AboutSection() {
         overflow-hidden
       "
     >
-      <NoelDecoration
-        src="/images/noel/flocon.png"
-        width={1173}
-        height={1280}
-        className="right-8 top-8 z-0 w-16 opacity-100 invert md:right-16 md:top-12 md:w-24"
-      />
       <SiteTwinkles variant={1} />
 
       {/* Image flottante à droite (desktop only) */}
