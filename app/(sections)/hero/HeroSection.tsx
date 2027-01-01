@@ -291,7 +291,7 @@ export default function HeroSection() {
               </ul>
             </div>
           </div>
-          <p className="absolute bottom-8 right-6 min-h-7 text-right text-xs font-semibold tracking-[0.14em] text-cyan-200 sm:bottom-10 sm:right-10 sm:text-sm lg:bottom-12 lg:right-16 lg:text-base">
+          <p className="absolute bottom-8 left-6 min-h-7 text-left text-xs font-semibold tracking-[0.14em] text-cyan-200 sm:bottom-10 sm:left-10 sm:text-sm lg:bottom-12 lg:left-16 lg:text-base">
             {typedPhrase}
             {cursorVisible && <span className="ml-1 inline-block">|</span>}
           </p>
