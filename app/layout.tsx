@@ -6,10 +6,9 @@ import ConditionalFooter from "@/components/ConditionalFooter";
 import { Inter } from "next/font/google";
 import { Archivo_Narrow } from "next/font/google";
 
-
 const archivo = Archivo_Narrow({
   subsets: ["latin"],
-  weight: ["400", "700"], 
+  weight: ["400", "700"],
 });
 
 const geistSans = Geist({
